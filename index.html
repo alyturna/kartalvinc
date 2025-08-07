@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartal - Tanıtım Sitesi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #1c1c1c;
+      color: #fff;
+    }
+    header {
+      background: #111;
+      color: #e60000;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: inline-block;
+    }
+    nav a:hover {
+      background: #e60000;
+    }
+    section {
+      padding: 20px;
+    }
+    .gallery img {
+      width: 200px;
+      margin: 10px;
+      border: 2px solid #555;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .sub-gallery-nav {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .sub-gallery-nav button {
+      margin: 5px;
+      padding: 10px 20px;
+      background-color: #e60000;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    .sub-gallery-nav button:hover {
+      background-color: #ff1a1a;
+    }
+    .hidden {
+      display: none;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KARTAL</h1>
+    <p>Vinç & Elektrik Hizmetleri</p>
+  </header>
+
+  <nav>
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#hizmetler">Hizmetler</a>
+  </nav>
+
+  <section id="anasayfa">
+    <h2>Ana Sayfa</h2>
+    <p>Kartal Vinç ve Elektrik olarak sektörde yılların verdiği tecrübe ile hizmetinizdeyiz.</p>
+  </section>
+
+  <section id="hakkimizda">
+    <h2>Hakkımızda</h2>
+    <p>Firmamız, profesyonel vinç çözümleri ve elektrik projeleri konusunda uzman kadrosuyla faaliyet göstermektedir.</p>
+  </section>
+
+  <section id="galeri">
+    <h2>Galeri</h2>
+    <div class="sub-gallery-nav">
+      <button onclick="showGallery('vinc')">Vinç Galerisi</button>
+      <button onclick="showGallery('manlift')">Manlift Galerisi</button>
+    </div>
+    <div id="vinc" class="gallery">
+      <img src="https://via.placeholder.com/200x150?text=Vin%C3%A7+1" alt="Vinç 1">
+      <img src="https://via.placeholder.com/200x150?text=Vin%C3%A7+2" alt="Vinç 2">
+      <img src="https://via.placeholder.com/200x150?text=Vin%C3%A7+3" alt="Vinç 3">
+    </div>
+    <div id="manlift" class="gallery hidden">
+      <img src="https://via.placeholder.com/200x150?text=Manlift+1" alt="Manlift 1">
+      <img src="https://via.placeholder.com/200x150?text=Manlift+2" alt="Manlift 2">
+      <img src="https://via.placeholder.com/200x150?text=Manlift+3" alt="Manlift 3">
+    </div>
+  </section>
+
+  <section id="hizmetler">
+    <h2>Hizmetler</h2>
+    <ul>
+      <li>Mobil Vinç Kiralama</li>
+      <li>Sepetli Platform Hizmeti</li>
+      <li>Elektrik Tesisat Kurulumu</li>
+      <li>Bakım ve Onarım Hizmetleri</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kartal Vinç & Elektrik. Tüm hakları saklıdır.</p>
+  </footer>
+
+  <script>
+    function showGallery(type) {
+      document.getElementById('vinc').classList.add('hidden');
+      document.getElementById('manlift').classList.add('hidden');
+      document.getElementById(type).classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
